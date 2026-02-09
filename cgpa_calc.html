@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CGPA Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="maindiv">
+
+  <h1>CGPA Calculator</h1>
+  <p class="subtitle">Enter GPA and credits for completed semesters</p>
+
+  <div class="header-row">
+    <span>Semester</span>
+    <span>GPA</span>
+    <span>Credits</span>
+  </div>
+
+  <div id="semesters"></div>
+
+  <div class="actions">
+    <button class="btn1" onclick="calculateCGPA()">Calculate CGPA</button>
+    <a href="index.html" class="btn1 outline">Back</a>
+  </div>
+
+  <div id="resultBox" class="result-box"></div>
+
+</div>
+
+<script>
+const semContainer = document.getElementById("semesters");
+
+for (let i = 1; i <= 10; i++) {
+  const row = document.createElement("div");
+  row.className = "course-row";
+  row.innerHTML = `
+    <span>Semester ${i}</span>
+    <input type="number" step="0.01" placeholder="GPA">
+    <input type="number" placeholder="Credits">
+  `;
+  semContainer.appendChild(row);
+}
+
+function calculateCGPA() {
+  let totalCredits = 0, sum = 0;
+
+  document.querySelectorAll(".course-row").forEach(row => {
+    const gpa = Number(row.children[1].value);
+    const credits = Number(row.children[2].value);
+
+    if (gpa && credits) {
+      totalCredits += credits;
+      sum += gpa * credits;
+    }
+  });
+
+  const box = document.getElementById("resultBox");
+
+  if (totalCredits === 0) {
+    box.innerText = "Please enter at least one semester.";
+    return;
+  }
+
+  box.innerHTML = `<strong>Calculated CGPA:</strong> ${(sum / totalCredits).toFixed(2)}`;
+}
+</script>
+</body>
+</html>

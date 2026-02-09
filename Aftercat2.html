@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>After CAT 2</title>
+<link rel="stylesheet" href="Gpapredictor.css">
+
+
+</head>
+
+<body>
+<div class="main">
+  <div class="div1" style="overflow-y:auto;">
+    <h1>After CAT 2</h1>
+    <h3>Strategic Decision</h3>
+
+    <p>CAT 1 (50)</p><input id="cat1" type="number">
+    <p>CAT 2 (50)</p><input id="cat2" type="number">
+    <p>DA 1</p><input id="da1" type="number">
+    <p>DA 2</p><input id="da2" type="number">
+    <p>Class Average (out of 50)</p><input id="avg" type="number">
+
+    
+
+    <div id="result" class="result-box"></div>
+<button class="btn" onclick="analyze()">Analyze</button>
+    <a href="theory.html" class="btn">Back</a>
+  </div>
+</div>
+
+<script>
+function analyze() {
+  const score =
+    (cat1.value / 50) * 15 +
+    (cat2.value / 50) * 15 +
+    Number(da1.value) +
+    Number(da2.value);
+
+  const avg = Number(document.getElementById("avg").value);
+  const diff = ((score - avg) / avg) * 100;
+
+  let msg = `Your current score: <b>${score.toFixed(2)}</b><br><br>`;
+
+  if (diff >= 15) {
+    msg += `<span class="good">Strong position.</span><br>
+            A/S achievable with normal FAT prep.`;
+  } else if (diff >= 5) {
+    msg += `<span class="good">Above average.</span><br>
+            A possible, B very safe.`;
+  } else if (diff >= -5) {
+    msg += `<span class="warn">Average zone.</span><br>
+            B likely, A only with strong FAT.`;
+  } else {
+    msg += `<span class="bad">Below average.</span><br>
+            Aim to secure pass & shift focus.`;
+  }
+
+  result.innerHTML = msg;
+}
+</script>
+</body>
+</html>

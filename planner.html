@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head> 
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .planner {
+      width: 95%;
+      max-width: 1100px;
+      /*background: #f0d3d3;*/
+      backdrop-filter: blur(22px);
+      padding: 20px;
+      border-radius: 20px;
+      overflow-x: auto;
+    }
+    h1{
+      font-size: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    th, td {
+      border: 1px solid #444;
+      padding: 10px;
+      min-width: 90px;
+    }
+
+    th {
+      background: #c6c1f0;
+    }
+
+    .day {
+      background: #d1d1d1;
+      font-weight: bold;
+    }
+
+    .slot {
+      background: #7ebe82;
+      cursor: pointer;
+    }
+
+    .slot:hover {
+      background: #7ebe82;
+    }
+  </style>
+</head>
+<body>
+
+<div class="planner">
+  <h1 style="text-align:center;">Study Planner</h1>
+<br>
+  <table id="plannerTable">
+    <tr>
+      <th>Day</th>
+      <th>8–9</th>
+      <th>9–10</th>
+      <th>10–11</th>
+      <th>11–12</th>
+      <th>12-1</th>
+      <th>1–2</th>
+      <th>2–3</th>
+      <th>3–4</th>
+      <th>4-5</th>
+      <th>5-6</th>
+      <th>6-7</th>
+      <th>7-8</th>
+      <th>8-9</th>
+      <th>9-10</th>
+
+    </tr>
+
+    <tr>
+      <td class="day">Mon</td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+
+      <td class="slot" contenteditable></td>
+    
+    </tr>
+
+    <tr>
+      <td class="day">Tue</td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+
+    
+    </tr>
+
+    <tr>
+      <td class="day">Wed</td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+
+    
+    </tr>
+    <tr>
+      <td class="day">Thur</td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+
+    
+    </tr>
+    <tr>
+      <td class="day">Fri</td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+      <td class="slot" contenteditable></td>
+
+    
+    </tr>
+  </table>
+
+  <br>
+  <button class="btn" onclick="savePlanner()">Save</button>
+  <button class="btn" onclick="location.href='index.html'">Back</button>
+</div>
+<script src="planner.js"></script>
+</body>
+</html>

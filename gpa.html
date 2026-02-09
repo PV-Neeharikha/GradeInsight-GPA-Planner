@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GPA Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="maindiv">
+
+  <h1>GPA Calculator</h1>
+  <p class="subtitle">Enter grades and credits for up to 12 courses</p>
+
+  <div class="header-row">
+    <span>Course</span>
+    <span>Credits</span>
+    <span>Grade</span>
+  </div>
+
+  <div id="courses"></div>
+
+  <div class="actions">
+    <button class="btn1" onclick="calculateGPA()">Calculate GPA</button>
+    <a href="index.html" class="btn1 outline">Back</a>
+  </div>
+
+  <div id="resultBox" class="result-box"></div>
+
+</div>
+
+<script>
+const gradePoints = { S:10, A:9, B:8, C:7, D:6, E:5, F:0 };
+const container = document.getElementById("courses");
+
+for (let i = 1; i <= 12; i++) {
+  const row = document.createElement("div");
+  row.className = "course-row";
+  row.innerHTML = `
+    <span>Course ${i}</span>
+    <input type="number" min="1" placeholder="Credits">
+    <select>
+      <option value="">Select</option>
+      <option>S</option><option>A</option><option>B</option>
+      <option>C</option><option>D</option><option>E</option><option>F</option>
+    </select>
+  `;
+  container.appendChild(row);
+}
+
+function calculateGPA() {
+  let totalCredits = 0, totalPoints = 0;
+
+  document.querySelectorAll(".course-row").forEach(row => {
+    const credits = Number(row.children[1].value);
+    const grade = row.children[2].value;
+
+    if (credits && grade) {
+      totalCredits += credits;
+      totalPoints += credits * gradePoints[grade];
+    }
+  });
+
+  const box = document.getElementById("resultBox");
+
+  if (totalCredits === 0) {
+    box.innerText = "Please enter at least one valid course.";
+    return;
+  }
+
+  box.innerHTML = `<strong>Calculated GPA:</strong> ${(totalPoints / totalCredits).toFixed(2)}`;
+}
+</script>
+</body>
+</html>

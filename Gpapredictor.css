@@ -1,0 +1,86 @@
+body {
+    height: 100vh;
+    background: url("https://previews.123rf.com/images/maljuki/maljuki1707/maljuki170700017/83034442-vector-seamless-education-pattern-cartoon-science-math-laboratory-chemistry-research-symbols.jpg") center/cover no-repeat;
+    backdrop-filter: blur(3px);
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+h1 {
+    font-size: 45px;
+    color:rgb(77, 115, 24);
+    text-align: center;
+    font-weight: bold;
+}
+h3 {
+    font-size: 40px;
+    color:rgb(77, 115, 24);
+    text-align: center;
+    margin-bottom: 0px;
+}
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+.div1 {
+    font-size: 25px;
+    color:black;
+    text-align: center;
+    padding: 25px;
+    width: 600px;
+    height: 520px;
+    background-color:#f4efefe4;
+    border-radius: 29px;
+    border-width: 3px;
+    box-shadow: 2px 5px 10px rgba(17, 17, 17, 0.925);
+    backdrop-filter: blur(10px);
+}
+.btn {
+    display: inline-block;
+    border-style: solid;
+    border-radius: 14px;
+    background-color: #394833b7;
+    border-color: rgb(75, 73, 73);
+    font-size: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    text-decoration: none;
+    color:#a1bdb9e2;
+    margin-right: 19px;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+    margin-top: 30px;
+}
+.btn:hover {
+    background-color: #0f2121;
+    transform: translateY(-6px);
+    box-shadow: 2px 5px 10px rgba(20, 20, 20, 0.566);
+    /*color :#215a28 */
+}
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #999;
+}
+.result-box {
+  margin-top: 15px;
+  padding: 15px;
+ /*background: #e9f3ef;*/
+  border-radius: 12px;
+  font-size: 18px;
+}
+.good { color: green; font-weight: bold; }
+.warn { color: #b57a00; font-weight: bold; }
+.bad { color: #b00020; font-weight: bold; }
+p {
+    font-size: 25px;
+    font-weight: 600;
+    color: #215a28;
+}

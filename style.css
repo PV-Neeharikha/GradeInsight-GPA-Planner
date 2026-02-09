@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  background: url("https://previews.123rf.com/images/aprilpie/aprilpie2002/aprilpie200200002/139204460-hand-drawn-set-of-college-school-study-element-and-good-grades-concept-of-excellent-grades.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.maindiv {
+    margin-top:100px;
+  width: 900px;
+  padding: 35px 45px;
+  background: rgba(232, 226, 226, 0.38);
+  backdrop-filter: blur(22px);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+
+h1 {
+  text-align: center;
+  font-size: 26px;
+  color: #215a28;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #3b6a4a;
+  margin-bottom: 25px;
+}
+
+.header-row, .course-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 10px 0;
+  align-items: center;
+}
+
+.header-row {
+  font-weight: bold;
+  border-bottom: 2px solid #487a58;
+  color: #215a28;
+}
+
+.course-row span {
+  font-weight: 600;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #999;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.btn1 {
+  background: #487a58;
+  color: #0d222d;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.btn1:hover {
+  background: #93c3a6;
+}
+
+.btn1.outline {
+  background: transparent;
+  border: 2px solid #487a58;
+}
+
+.result-box {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #215a28;
+}
+.btn {
+    background: #487a58;
+    color: #0d222d;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.btn:hover {
+    background: #93c3a6;
+    transform: translateY(-3px);
+}

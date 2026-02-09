@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Final Outcome</title>
+<link rel="stylesheet" href="Gpapredictor.css">
+
+
+</head>
+
+<body>
+<div class="main">
+  <div class="div1" style="overflow-y:auto;">
+    <h1>Final Result</h1>
+    <h3>Reality Check</h3>
+
+    <p>CAT 1</p><input id="cat1">
+    <p>CAT 2</p><input id="cat2">
+    <p>DA 1</p><input id="da1">
+    <p>DA 2</p><input id="da2">
+    <p>DA 3</p><input id="da3">
+    <p>FAT (100)</p><input id="fat">
+    <p>Class Average</p><input id="avg">
+
+    
+
+    <div id="result" class="result-box"></div>
+<button class="btn" onclick="final()">Calculate</button>
+    <a href="theory.html" class="btn">Back</a>
+  </div>
+</div>
+
+<script>
+function final() {
+  const total =
+    (cat1.value / 50) * 15 +
+    (cat2.value / 50) * 15 +
+    Number(da1.value) +
+    Number(da2.value) +
+    Number(da3.value) +
+    (fat.value / 100) * 40;
+
+  const avg = Number(document.getElementById("avg").value);
+  const diff = ((total - avg) / avg) * 100;
+
+  let grade;
+  if (diff >= 15 && total >= 90) grade = "S";
+  else if (diff >= 5) grade = "A";
+  else if (diff >= -5) grade = "B";
+  else if (diff >= -15) grade = "C";
+  else grade = "D/E/F";
+
+  result.innerHTML =
+    `Final Score: <b>${total.toFixed(2)}</b><br>
+     Likely Grade: <b>${grade}</b>`;
+}
+</script>
+</body>
+</html>

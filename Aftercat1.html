@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>After CAT 1</title>
+<link rel="stylesheet" href="Gpapredictor.css">
+
+</head>
+
+<body>
+<div class="main">
+  <div class="div1" style="overflow-y:auto;">
+    <h1>After CAT 1</h1>
+    <h3>Where do you stand?</h3>
+
+    <p>Your CAT 1 (50)</p>
+    <input id="cat1" type="number">
+
+    <p>Your DA 1 (10)</p>
+    <input id="da1" type="number">
+
+    <p>Class Average (out of 25)</p>
+    <input id="avg" type="number">
+
+    
+
+    <div id="result" class="result-box"></div>
+<button class="btn" onclick="analyze()">Analyze</button>
+    <a href="theory.html" class="btn">Back</a>
+  </div>
+</div>
+
+<script>
+function analyze() {
+  const score = (cat1.value / 50) * 15 + Number(da1.value);
+  const avg = Number(document.getElementById("avg").value);
+
+  const diff = ((score - avg) / avg) * 100;
+
+  let msg = `Your current score: <b>${score.toFixed(2)}</b><br><br>`;
+
+  if (diff >= 15) {
+    msg += `<span class="good">You are well above average.</span><br>
+            S/A is realistic if consistency continues.`;
+  } else if (diff >= 5) {
+    msg += `<span class="good">You are above average.</span><br>
+            A/B is realistic. CAT 2 matters.`;
+  } else if (diff >= -5) {
+    msg += `<span class="warn">You are around average.</span><br>
+            B/C is realistic. Improve CAT 2 to push higher.`;
+  } else {
+    msg += `<span class="bad">You are below average.</span><br>
+            High grades are unlikely. Focus selectively.`;
+  }
+
+  result.innerHTML = msg;
+}
+</script>
+</body>
+</html>
