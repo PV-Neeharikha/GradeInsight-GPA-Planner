@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    background: url("https://previews.123rf.com/images/aprilpie/aprilpie2002/aprilpie200200002/139204460-hand-drawn-set-of-college-school-study-element-and-good-grades-concept-of-excellent-grades.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+.maindiv {
+    width: 900px;
+    height:857px;
+    padding: 40px;
+    background: rgba(232, 226, 226, 0.343);
+    backdrop-filter: blur(24px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    color: #19513d;
+    margin-top: 5px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    color: #215a28;
+    font-weight: 50px;
+    font-size: 25px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.261);
+    text-decoration-line: underline;
+    text-decoration-color: #487a58;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+}
+.subject {
+    display: grid;
+    grid-template-columns: 140px 1fr 160px 1fr auto;
+    align-items: center;
+    gap: 15px 20px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #215a28;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #999;
+    font-size: 14px;
+}
+
+.btn {
+    background: #487a58;
+    color: #0d222d;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.btn:hover {
+    background: #93c3a6;
+    transform: translateY(-3px);
+}
+
+p {
+    white-space: nowrap;
+    font-size: 22px;
+    font-weight:bold ;
+    color:#215a28;
+    text-shadow:
+        0 0 5px #93c3a6,
+        0 0 15px #93c3a6,
+        0 0 30px #93c3a6,
+        0 0 60px #93c3a6;
+}
+.btn1 {
+    display: inline-block;
+    margin: 40px auto;
+    background: #487a58;
+    color: #0d222d;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.btn1:hover {
+    background: #93c3a6;
+    transform: translateY(-4px);
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center; 
+  gap: 15px;               
+  margin-top: 20px;
+}

@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    background: url("https://previews.123rf.com/images/aprilpie/aprilpie2002/aprilpie200200002/139204460-hand-drawn-set-of-college-school-study-element-and-good-grades-concept-of-excellent-grades.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #215a28;
+    font-weight: 50px;
+    font-size: 55px;
+}
+.btn {
+    background: #487a58;
+    color: #0d222d;
+    padding: 12px;
+    border-radius: 8px;
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #93c3a6;
+}
+
+.maindiv {
+    width: 450px;
+    padding: 40px;
+    background: rgba(232, 226, 226, 0.343);
+    backdrop-filter: blur(24px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    color: #19513d;
+}

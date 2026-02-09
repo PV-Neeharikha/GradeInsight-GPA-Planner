@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/Login.css">
+    <title>Login Page</title>
+</head>
+<body>
+    
+    <div class="maindiv">
+        <div class="loginform">
+            <h1>GradeInsight<br>GPA Planner</h1>
+            <form id="form1" onsubmit="return validateLogin()">
+                <label for="user_name" class="labell">Enter Username:</label>
+                <input id="user_name" name="user_name" placeholder="  Enter User Name" class="inputt" type="text"><br><br>
+
+                <label for="password" class="labell">Enter Password:</label>
+                <input id="password" name="password" placeholder="  Enter Password" class="inputt" type="password"><br><br>
+
+                <button class="btn" type="submit">Login</button><br>
+            </form>
+        </div>
+        <div class="other">
+            <p>FORGOT PASSWORD ?  <p>
+            <button type="button" class="btn" onclick="openForgotPassword()">Forgot Password</button><br><br>
+            <p>ARE YOU NEW ? SIGN UP </p>
+            <button type="button" class="btn" onclick="openSignup()">Sign Up</button>
+        </div>
+    </div>
+    <script src="SCRIPT/Login.js"></script>
+</body>
+</html>

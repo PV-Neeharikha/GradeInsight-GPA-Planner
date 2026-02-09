@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/Labposs.css">
+    <title>LAB PREDICTER</title>
+</head>
+<body>
+
+<div class="maindiv">
+
+    <h1 id="subjectHeading"></h1>
+
+    <div class="subjectone">
+        <label>SUBJECT INTERNAL:</label>
+        <input id="subjectinternal" type="number" placeholder="Enter Subject Internal">
+
+        <label>OUT OF:</label>
+        <input id="subjectinternaloutof" type="number" placeholder="Enter Total Marks">
+
+        <button type="button" class="btn" onclick="goToMark()">PREDICT</button>
+    </div>
+    <br>
+    <p id="output"></p>
+    <br>
+    <button type="button" class="btn" onclick="goToOriginal()">Back</button>
+
+</div>
+
+<script src="SCRIPT/Labposs.js"></script>
+
+</body>
+</html>

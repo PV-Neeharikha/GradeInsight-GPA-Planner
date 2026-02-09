@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: url("https://previews.123rf.com/images/aprilpie/aprilpie2002/aprilpie200200002/139204460-hand-drawn-set-of-college-school-study-element-and-good-grades-concept-of-excellent-grades.jpg")
+        center / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.labell {
+    color: #215a28;
+    text-align: left;
+    display: block;
+}
+.maindiv {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Signupform {
+    width: 480px;
+    padding: 35px;
+    background: rgba(232, 226, 226, 0.35);
+    backdrop-filter: blur(24px);
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    color: #19513d;
+}
+
+h1 {
+    font-size: 48px;
+    color: #215a28;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 18px;
+    color: #215a28;
+    margin-bottom: 15px;
+}
+
+.inputt {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    background: rgba(70, 68, 68, 0.35);
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 15px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.25);
+}
+
+.inputt::placeholder {
+    color: #1d1c1c;
+}
+
+.inputt:focus {
+    outline: none;
+    background: rgba(70, 68, 68, 0.5);
+}
+
+.btn {
+    display: inline-block;
+    background: #487a58;
+    color: #0d222d;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #93c3a6;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 520px) {
+    .Signupform {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+}
